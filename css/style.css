@@ -349,6 +349,7 @@ body {
   text-transform: uppercase;
   text-align: center;
   color: #ffd70d;
+  white-space: nowrap;
   transition: color .5s ease
 }
 .footer__contacts {
@@ -381,6 +382,7 @@ body {
   font-weight: 700;
   line-height: 120%;
   color: #fff;
+  white-space: nowrap;
   transition: color .5s ease
 }
 .footer__bottom {
