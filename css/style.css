@@ -1190,6 +1190,23 @@ body:not(.lg-from-hash) .lg-outer.lg-start-zoom .lg-item:not(.lg-zoomable).lg-co
   right: 0;
   left: 0
 }
+@media (min-width:23.43625em) {
+  .header__left {
+    gap: 40px
+  }
+  .header__socials {
+    gap: 30px
+  }
+  .footer__phone span {
+    font-size: 30px
+  }
+  .main-section__title {
+    font-size: 41px
+  }
+  .contact__phone {
+    font-size: 30px
+  }
+}
 @media (min-width:47.99875em) {
   .service__body {
     gap: 20px
@@ -1451,22 +1468,5 @@ body:not(.lg-from-hash) .lg-outer.lg-start-zoom .lg-item:not(.lg-zoomable).lg-co
   .proposition__item {
     flex: 0 0 calc(25% - 15px);
     width: calc(25% - 15px)
-  }
-}
-@media (min-width:374.98px) {
-  .header__left {
-    gap: 40px
-  }
-  .header__socials {
-    gap: 30px
-  }
-  .footer__phone span {
-    font-size: 30px
-  }
-  .main-section__title {
-    font-size: 41px
-  }
-  .contact__phone {
-    font-size: 30px
   }
 }
