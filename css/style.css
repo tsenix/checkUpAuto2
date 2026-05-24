@@ -519,7 +519,8 @@ body {
   position: relative;
   aspect-ratio: 285/214;
   border-radius: 8px;
-  overflow: hidden
+  overflow: hidden;
+  transition: all .5s ease
 }
 .proposition__item img {
   position: absolute;
@@ -1366,6 +1367,10 @@ body:not(.lg-from-hash) .lg-outer.lg-start-zoom .lg-item:not(.lg-zoomable).lg-co
     margin: 0;
     padding: 0;
     overflow: visible
+  }
+  .proposition__item:hover {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1)
   }
   .why__body {
     margin: 0;

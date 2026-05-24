@@ -1968,7 +1968,8 @@ PERFORMANCE OF THIS SOFTWARE.
                     licenseKey: "7EC452A9-0CFD441C-BD984C7C-17C8456E",
                     speed: 500,
                     controls: true,
-                    download: false
+                    download: false,
+                    getCaptionFromTitleOrAlt: false
                 })
             });
         }));
